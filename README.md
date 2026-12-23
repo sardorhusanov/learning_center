@@ -1,4 +1,4 @@
-# IELTS Zone CRM
+# Edu CRM
 
 O'quv markazi uchun CRM demo. Backend va build bosqichi yo'q: oddiy HTML, CSS va JavaScript.
 

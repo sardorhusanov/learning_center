@@ -1,4 +1,4 @@
-/* IELTS Zone CRM: ko'rinishlar va amallar. */
+/* Edu CRM: ko'rinishlar va amallar. */
 (function () {
   'use strict';
   const { DB, COURSES, STAGES, SOURCES, METHODS, ROOMS, MONTHS, DAYS, DAYS_SHORT, parse, today, addDays, uid, lessonDates, esc, num, fmtPhone } = window.CRM;
@@ -99,7 +99,7 @@
       return `<a href="#${id}" class="nav${ui.view === id ? ' on' : ''}"${ui.view === id ? ' aria-current="page"' : ''}>${ic(v.icon)}<span>${v.name}</span>${id === 'leads' && newLeads ? `<b class="count" aria-label="${newLeads} ta yangi">${newLeads}</b>` : ''}</a>`;
     };
     $('#side').innerHTML = `
-      <div class="brand"><img src="favicon.svg" width="34" height="34" alt=""><div><b>IELTS Zone</b><small>O'quv markazi CRM</small></div>${iconBtn('menu-close', 'x', 'Menyuni yopish')}</div>
+      <div class="brand"><img src="favicon.svg" width="34" height="34" alt=""><div><b>Edu CRM</b><small>O'quv markazi tizimi</small></div>${iconBtn('menu-close', 'x', 'Menyuni yopish')}</div>
       <nav>${['home', 'leads', 'students', 'attendance', 'payments', 'groups'].map(link).join('')}<hr>${link('website')}</nav>
       <div class="demo"><b>Demo rejim</b><p>O'zgarishlar faqat shu brauzerda saqlanadi.</p><button type="button" class="link" data-act="reset">${ic('reset', 15)}Boshidan boshlash</button></div>
       <div class="me">${avatar('Aziz Karimov')}<div><b>Aziz Karimov</b><small>Bosh administrator</small></div></div>`;
@@ -122,7 +122,7 @@
   function route() {
     const v = location.hash.slice(1);
     ui.view = VIEWS[v] ? v : 'home';
-    document.title = `${VIEWS[ui.view].name} · IELTS Zone CRM`;
+    document.title = `${VIEWS[ui.view].name} · Edu CRM`;
     document.body.classList.remove('menu-open');
     render();
     window.scrollTo(0, 0);
@@ -364,7 +364,7 @@
   };
 
   /* ---------- 7. Web-sayt ---------- */
-  R.website = () => head('Web-sayt', "Saytdagi ariza shu zahoti Lidlar bo'limiga tushadi.", `<a class="btn" href="site.html" target="_blank" rel="noopener">${ic('external', 17)}Yangi oynada ochish</a>`) + `<div class="frame"><iframe src="site.html" title="IELTS Zone web-sayti"></iframe></div>`;
+  R.website = () => head('Web-sayt', "Saytdagi ariza shu zahoti Lidlar bo'limiga tushadi.", `<a class="btn" href="site.html" target="_blank" rel="noopener">${ic('external', 17)}Yangi oynada ochish</a>`) + `<div class="frame"><iframe src="site.html" title="Edu Center web-sayti"></iframe></div>`;
 
   /* ---------- Dialoglar ---------- */
   function dialog(title, body, submit, onSubmit) {
@@ -461,7 +461,7 @@
 
   function receipt(id) {
     const t = S().txns.find(x => x.id === id), s = student(t.studentId);
-    dialog("To'lov cheki", `<div class="receipt"><b>IELTS Zone</b><small>Demo chek</small><dl><dt>O'quvchi</dt><dd>${esc(s ? s.name : "O'chirilgan")}</dd><dt>Kurs</dt><dd>${esc(s ? s.course : '–')}</dd><dt>Sana</dt><dd>${fmtDate(t.date)}</dd><dt>Usul</dt><dd>${esc(t.method)}</dd><dt>Summa</dt><dd><b>${som(t.amount)}</b></dd></dl></div><div class="pacts">${btn('print', 'Chop etish', { icon: 'print' })}</div>`, '', () => {});
+    dialog("To'lov cheki", `<div class="receipt"><b>Edu Center</b><small>Demo chek</small><dl><dt>O'quvchi</dt><dd>${esc(s ? s.name : "O'chirilgan")}</dd><dt>Kurs</dt><dd>${esc(s ? s.course : '–')}</dd><dt>Sana</dt><dd>${fmtDate(t.date)}</dd><dt>Usul</dt><dd>${esc(t.method)}</dd><dt>Summa</dt><dd><b>${som(t.amount)}</b></dd></dl></div><div class="pacts">${btn('print', 'Chop etish', { icon: 'print' })}</div>`, '', () => {});
   }
 
   function confirmBox(title, text, yes, fn) { dialog(title, `<p>${text}</p>`, yes, () => { fn(); }); }
