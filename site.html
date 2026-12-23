@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IELTS Zone (demo sayt)</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root { --navy: #14204a; --blue: #2f5bea; --sun: #ffc83d; --ink: #151924; --mute: #5b6375; --line: #dfe3ec; }
+    * { box-sizing: border-box; } html { scroll-behavior: smooth; }
+    body { margin: 0; font: 400 17px/1.55 Onest, system-ui, sans-serif; color: var(--ink); background: #fff; }
+    h1, h2, h3, p { margin: 0; } a { color: inherit; }
+    .in { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .hero { background: var(--navy); color: #fff; padding-bottom: 72px; }
+    header { display: flex; align-items: center; gap: 28px; padding: 22px 0; } header b { font-size: 19px; margin-right: auto; } header a { text-decoration: none; font-weight: 500; font-size: 16px; } header a:hover { text-decoration: underline; }
+    .hg { display: grid; grid-template-columns: 1.25fr 1fr; gap: 56px; align-items: center; padding-top: 44px; }
+    h1 { font-size: clamp(36px, 5.2vw, 60px); line-height: 1.06; font-weight: 800; letter-spacing: -.03em; text-wrap: balance; } h1 em { font-style: normal; color: var(--sun); }
+    .hg p.s { margin-top: 22px; font-size: 19px; color: #c9d2f0; max-width: 34em; }
+    form { background: #fff; color: var(--ink); border-radius: 18px; padding: 28px; } form h2 { font-size: 23px; line-height: 1.25; } form > p { color: var(--mute); font-size: 15px; margin: 6px 0 18px; }
+    label { display: block; font-size: 15px; font-weight: 500; margin-bottom: 13px; } input, select { display: block; width: 100%; margin-top: 6px; height: 48px; padding: 0 14px; font: inherit; font-size: 16px; color: inherit; background: #fff; border: 1px solid #c4cad8; border-radius: 10px; }
+    button { width: 100%; height: 52px; border: 0; border-radius: 10px; background: var(--blue); color: #fff; font: 600 17px Onest, sans-serif; cursor: pointer; margin-top: 4px; } button:hover { background: #2449c4; }
+    :focus-visible { outline: 3px solid var(--sun); outline-offset: 2px; } form :focus-visible { outline-color: var(--blue); }
+    section { padding: 72px 0; } section h2 { font-size: 34px; letter-spacing: -.02em; line-height: 1.15; margin-bottom: 28px; }
+    .price { width: 100%; border-collapse: collapse; } .price td { padding: 20px 0; border-top: 1px solid var(--line); vertical-align: middle; } .price tr:last-child td { border-bottom: 1px solid var(--line); } .price td:first-child { font-size: 20px; font-weight: 600; } .price td:nth-child(2) { color: var(--mute); } .price td:last-child { text-align: right; font-weight: 600; font-size: 19px; white-space: nowrap; } .price small { font-weight: 400; color: var(--mute); font-size: 15px; }
+    .team { background: #f1f4fc; } .tg { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; } .tg div { background: #fff; border-radius: 16px; padding: 24px; } .tg strong { display: block; font-size: 46px; line-height: 1; font-weight: 800; letter-spacing: -.03em; color: var(--blue); margin-bottom: 20px; } .tg b { display: block; } .tg span { color: var(--mute); font-size: 15px; }
+    footer { padding: 32px 0; color: var(--mute); font-size: 15px; } footer .in { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .done { text-align: center; padding: 28px 0; }
+    @media (max-width: 860px) { .hg { grid-template-columns: 1fr; gap: 36px; padding-top: 24px; } .tg { grid-template-columns: 1fr 1fr; } header { gap: 18px; } section { padding: 52px 0; } }
+    @media (max-width: 560px) { .price tr { display: grid; grid-template-columns: 1fr auto; border-top: 1px solid var(--line); padding: 16px 0; } .price td, .price tr:last-child td { border: 0; padding: 0; } .price td:nth-child(2) { grid-row: 2; font-size: 15px; } .price small { display: none; } .tg div { padding: 18px; } header a.o { display: none; } form { padding: 22px; } }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+</head>
+<body>
+  <div class="hero"><div class="in">
+    <header><b>IELTS Zone</b><a class="o" href="#kurslar">Kurslar</a><a class="o" href="#ustozlar">O'qituvchilar</a><a href="https://t.me/ieltszone_uz" target="_blank" rel="noopener">Telegram</a></header>
+    <div class="hg"><div>
+      <h1><em>IELTS 8.5+</em> o'qituvchilar bilan maqsadingizga erishing</h1>
+      <p class="s">Har hafta Mock imtihon, individual nazorat va zamonaviy metodika. Birinchi sinov darsi bepul.</p>
+    </div>
+    <form id="form"><h2>Bepul sinov darsiga yoziling</h2><p>Administrator siz bilan bog'lanadi.</p>
+      <label>Ismingiz<input name="name" required maxlength="60" autocomplete="name"></label>
+      <label>Telefon<input name="phone" type="tel" required placeholder="+998 90 123 45 67" autocomplete="tel"></label>
+      <label>Kurs<select name="course" id="course"></select></label>
+      <button>Yozilish</button></form></div>
+  </div></div>
+  <section id="kurslar"><div class="in"><h2>Kurslar va narxlar</h2><table class="price"><tbody id="prices"></tbody></table></div></section>
+  <section id="ustozlar" class="team"><div class="in"><h2>Har bir o'qituvchining o'z IELTS natijasi bor</h2><div class="tg" id="team"></div></div></section>
+  <footer><div class="in"><span>IELTS Zone, Toshkent va Samarqand</span><span>Demo sayt: ariza faqat shu brauzerdagi CRM ga tushadi</span></div></footer>
+  <script src="js/data.js"></script>
+  <script>
+    (function () {
+      const { DB, COURSES, esc, num, uid, today, fmtPhone } = window.CRM;
+      const info = { 'IELTS Intensive': 'Haftada 3 kun, 2 soatdan', 'Pre-IELTS': 'Haftada 3 kun, 1,5 soatdan', 'CEFR': 'Haftada 3 kun, 1,5 soatdan', 'General English': "Beginner'dan Upper darajagacha", 'Kids English': '7–12 yosh uchun' };
+      DB.load();
+      document.getElementById('course').innerHTML = Object.keys(COURSES).map(c => `<option>${c}</option>`).join('');
+      document.getElementById('prices').innerHTML = Object.entries(COURSES).map(([c, p]) => `<tr><td>${c}</td><td>${info[c]}</td><td>${num(p)} so'm <small>oyiga</small></td></tr>`).join('');
+      document.getElementById('team').innerHTML = DB.state.teachers.map(t => `<div><strong>${esc(t.band)}</strong><b>${esc(t.name)}</b><span>${esc(t.course)}</span></div>`).join('');
+      const form = document.getElementById('form');
+      form.onsubmit = e => {
+        e.preventDefault();
+        const o = Object.fromEntries(new FormData(form));
+        o.name = o.name.trim(); if (!o.name) return;
+        DB.load(); // CRM oynasidagi oxirgi o'zgarishlar ustidan yozmaslik uchun
+        DB.state.leads.unshift({ id: uid('l'), name: o.name, phone: fmtPhone(o.phone), course: o.course, source: 'Web-sayt', stage: 'new', date: today(), note: '' });
+        DB.save();
+        form.innerHTML = `<div class="done" role="status" tabindex="-1"><h2>Rahmat, ${esc(o.name)}!</h2><p>Arizangiz qabul qilindi. ${esc(o.course)} bo'yicha administrator siz bilan bog'lanadi.</p></div>`;
+        form.firstChild.focus();
+      };
+    })();
+  </script>
+</body>
+</html>
